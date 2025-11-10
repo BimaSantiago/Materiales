@@ -24,6 +24,7 @@ import CompraDetalle from "@/components/secciones/CompraDetalle";
 import Ajustes from "@/components/secciones/Ajustes";
 import AjustesDetalle from "@/components/secciones/AjustesDetalle";
 import Unidades from "@/components/secciones/Unidades";
+import Reportes from "@/components/secciones/Reportes";
 export default function Page() {
   return (
     <SidebarProvider>
@@ -73,6 +74,7 @@ export default function Page() {
               <Route path="/ajustes" element={<Ajustes />} />
               <Route path="/ajustesDetalle" element={<AjustesDetalle />} />
               <Route path="/unidades" element={<Unidades />} />
+              <Route path="/reportes" element={<Reportes />} />
             </Routes>
           </BrowserRouter>
         </div>

@@ -78,12 +78,8 @@ const data = {
       icon: Settings2,
       items: [
         {
-          title: "Ventas",
-          url: "#",
-        },
-        {
-          title: "Compras",
-          url: "#",
+          title: "Graficas",
+          url: "/reportes",
         },
       ],
     },
@@ -92,10 +88,6 @@ const data = {
       url: "/",
       icon: Settings2,
       items: [
-        {
-          title: "Categorias",
-          url: "#",
-        },
         {
           title: "Unidades de Medida",
           url: "/unidades",
